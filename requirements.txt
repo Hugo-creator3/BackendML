@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+langchain
+langchain-google-genai
+python-dotenv
+PyJWT
+pydantic
